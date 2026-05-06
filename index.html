@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecmacor - Taller de Mecánica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Encabezado y Navegación -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>Tecmacor</h1>
+                    <p class="logo-subtitle">Taller de Mecánica</p>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección Héroe -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Bienvenido a Tecmacor</h2>
+            <p>Tu taller de confianza para la reparación y mantenimiento de tu vehículo</p>
+            <button class="btn btn-primary" onclick="document.getElementById('contacto').scrollIntoView({behavior: 'smooth'})">Contáctanos</button>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="servicio-icon">🔧</div>
+                    <h3>Reparación General</h3>
+                    <p>Reparación de motores, transmisiones y sistemas de frenos con técnicos certificados.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">🛢️</div>
+                    <h3>Cambio de Aceite</h3>
+                    <p>Cambio de aceite, filtros y mantenimiento preventivo de tu vehículo.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">⚙️</div>
+                    <h3>Alineación y Balanceo</h3>
+                    <p>Servicio completo de alineación, balanceo de llantas y suspensión.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">🔋</div>
+                    <h3>Sistema Eléctrico</h3>
+                    <p>Diagnóstico y reparación del sistema eléctrico y batería de tu auto.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">🌡️</div>
+                    <h3>Aire Acondicionado</h3>
+                    <p>Recarga y mantenimiento del sistema de aire acondicionado.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">🚗</div>
+                    <h3>Diagnóstico</h3>
+                    <p>Diagnóstico computarizado para detectar fallas en tu vehículo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Galería -->
+    <section id="galeria" class="galeria">
+        <div class="container">
+            <h2 class="section-title">Galería de Trabajos</h2>
+            <div class="galeria-grid">
+                <div class="galeria-item" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Crect fill='%23667eea' width='300' height='200'/%3E%3C/svg%3E" alt="Trabajo 1">
+                    <div class="galeria-overlay">
+                        <h3>Reparación Motor</h3>
+                    </div>
+                </div>
+                <div class="galeria-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Crect fill='%23f093fb' width='300' height='200'/%3E%3C/svg%3E" alt="Trabajo 2">
+                    <div class="galeria-overlay">
+                        <h3>Cambio de Llantas</h3>
+                    </div>
+                </div>
+                <div class="galeria-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Crect fill='%234facfe' width='300' height='200'/%3E%3C/svg%3E" alt="Trabajo 3">
+                    <div class="galeria-overlay">
+                        <h3>Alineación</h3>
+                    </div>
+                </div>
+                <div class="galeria-item" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Crect fill='%23fa709a' width='300' height='200'/%3E%3C/svg%3E" alt="Trabajo 4">
+                    <div class="galeria-overlay">
+                        <h3>Sistema Eléctrico</h3>
+                    </div>
+                </div>
+                <div class="galeria-item" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Crect fill='%2330cfd0' width='300' height='200'/%3E%3C/svg%3E" alt="Trabajo 5">
+                    <div class="galeria-overlay">
+                        <h3>Mantenimiento</h3>
+                    </div>
+                </div>
+                <div class="galeria-item" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Crect fill='%23a8edea' width='300' height='200'/%3E%3C/svg%3E" alt="Trabajo 6">
+                    <div class="galeria-overlay">
+                        <h3>Aire Acondicionado</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <div class="info-item">
+                        <h3>📍 Ubicación</h3>
+                        <p>Calle Principal 123<br>Montoro</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📞 Teléfono</h3>
+                        <p>(34) 957 234 538
+                    </div>
+                    <div class="info-item">
+                        <h3>⏰ Horario</h3>
+                        <p>Lunes a Viernes: 8:00 - 18:00<br>Sábado: 9:00 - 14:00</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📧 Email</h3>
+                        <p>info@tecmacor.com</p>
+                    </div>
+                </div>
+                <form class="contacto-form" id="contactForm">
+                    <input type="text" placeholder="Tu Nombre" required>
+                    <input type="email" placeholder="Tu Email" required>
+                    <textarea placeholder="Tu Mensaje" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Tecmacor - Taller de Mecánica. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon">Facebook</a>
+                <a href="#" class="social-icon">Instagram</a>
+                <a href="#" class="social-icon">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
